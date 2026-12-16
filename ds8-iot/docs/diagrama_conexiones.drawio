@@ -1,0 +1,105 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="pkQvk2zUd8fJ-3tCJUVD">
+    <mxGraphModel dx="1319" dy="843" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c_title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=18;fontStyle=1;fontColor=#1A202C;" value="DIAGRAMA DE CONEXIONES FÍSICAS - NODO ESP32 (TEMPIFY)" vertex="1">
+          <mxGeometry height="30" width="600" x="280" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="esp_core" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2D3748;fontColor=#FFFFFF;strokeColor=#1A202C;strokeWidth=2;fontSize=14;" value="&lt;b&gt;MICROCONTROLADOR&lt;br&gt;ESP32 DevKit&lt;/b&gt;" vertex="1">
+          <mxGeometry height="440" width="220" x="450" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="p_3v3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FED7D7;strokeColor=#C53030;fontStyle=1;fontSize=11;" value="3V3" vertex="1">
+          <mxGeometry height="25" width="40" x="410" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="p_gnd1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#CBD5E0;strokeColor=#2D3748;fontStyle=1;fontSize=11;" value="GND" vertex="1">
+          <mxGeometry height="25" width="40" x="410" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="p_gpio4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#BEE3F8;strokeColor=#2B6CB0;fontStyle=1;fontSize=11;" value="GPIO 4" vertex="1">
+          <mxGeometry height="25" width="55" x="395" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="p_5v" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FEB2B2;strokeColor=#9B2C2C;fontStyle=1;fontSize=11;" value="5V" vertex="1">
+          <mxGeometry height="25" width="40" x="410" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="p_gpio23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#C6F6D5;strokeColor=#276749;fontStyle=1;fontSize=11;" value="GPIO 23" vertex="1">
+          <mxGeometry height="25" width="60" x="670" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="p_gpio22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FED7D7;strokeColor=#9B2C2C;fontStyle=1;fontSize=11;" value="GPIO 22" vertex="1">
+          <mxGeometry height="25" width="60" x="670" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="p_gpio25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FEFCBF;strokeColor=#975A16;fontStyle=1;fontSize=11;" value="GPIO 25" vertex="1">
+          <mxGeometry height="25" width="60" x="670" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="p_gnd2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#CBD5E0;strokeColor=#2D3748;fontStyle=1;fontSize=11;" value="GND" vertex="1">
+          <mxGeometry height="25" width="60" x="670" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="dht11_box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=10;fillColor=#EBF8FF;strokeColor=#3182CE;strokeWidth=2;fontSize=12;" value="&lt;b&gt;Sensor DHT11&lt;/b&gt;&lt;br&gt;(Temperatura y Humedad)&lt;hr&gt;• VCC (+) &amp;rarr; 3V3&lt;br&gt;• OUT (Data) &amp;rarr; GPIO 4&lt;br&gt;• GND (-) &amp;rarr; GND" vertex="1">
+          <mxGeometry height="140" width="210" x="90" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="led_v_box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=10;fillColor=#F0FFF4;strokeColor=#38A169;strokeWidth=2;fontSize=11;" value="&lt;b&gt;LED Verde (Estado Normal)&lt;/b&gt;&lt;br&gt;• Ánodo (+) &amp;rarr; R 220 &amp;Omega; &amp;rarr; GPIO 23&lt;br&gt;• Cátodo (-) &amp;rarr; GND común" vertex="1">
+          <mxGeometry height="75" width="240" x="830" y="135" as="geometry" />
+        </mxCell>
+        <mxCell id="led_r_box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=10;fillColor=#FFF5F5;strokeColor=#E53E3E;strokeWidth=2;fontSize=11;" value="&lt;b&gt;LED Rojo (Alerta &amp;ge; 30 °C)&lt;/b&gt;&lt;br&gt;• Ánodo (+) &amp;rarr; R 220 &amp;Omega; &amp;rarr; GPIO 22&lt;br&gt;• Cátodo (-) &amp;rarr; GND común" vertex="1">
+          <mxGeometry height="75" width="240" x="830" y="235" as="geometry" />
+        </mxCell>
+        <mxCell id="buzzer_box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=10;fillColor=#FFFFF0;strokeColor=#D69E2E;strokeWidth=2;fontSize=11;" value="&lt;b&gt;Etapa de Potencia: Transistor S8050 + Buzzer Activo&lt;/b&gt;&lt;hr&gt;• &lt;b&gt;Base (B):&lt;/b&gt; GPIO 25 (via R 1 k&amp;Omega;)&lt;br&gt;• &lt;b&gt;Emisor (E):&lt;/b&gt; GND común&lt;br&gt;• &lt;b&gt;Colector (C):&lt;/b&gt; Terminal negativo (-) del Buzzer&lt;br&gt;• &lt;b&gt;Positivo (+) Buzzer:&lt;/b&gt; Pin 5V de ESP32" vertex="1">
+          <mxGeometry height="145" width="280" x="810" y="385" as="geometry" />
+        </mxCell>
+        <mxCell id="gnd_bus" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#4A5568;fontColor=#FFFFFF;fontStyle=1;fontSize=11;" value="Riel GND Común del Protoboard" vertex="1">
+          <mxGeometry height="25" width="620" x="450" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="c1" edge="1" parent="1" source="p_3v3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#E53E3E;strokeWidth=2;" target="dht11_box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c2" edge="1" parent="1" source="p_gnd1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#2D3748;strokeWidth=2;" target="dht11_box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c3" edge="1" parent="1" source="p_gpio4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#3182CE;strokeWidth=2;" target="dht11_box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" edge="1" parent="1" source="p_gpio23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#38A169;strokeWidth=2;fontSize=10;" target="led_v_box" value="R 220Ω">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" edge="1" parent="1" source="p_gpio22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#E53E3E;strokeWidth=2;fontSize=10;" target="led_r_box" value="R 220Ω">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c6" edge="1" parent="1" source="p_gpio25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#D69E2E;strokeWidth=2;fontSize=10;" target="buzzer_box" value="R 1kΩ (Base)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c7" edge="1" parent="1" source="p_5v" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#C53030;strokeWidth=2;fontSize=10;exitX=0;exitY=0.5;entryX=0;entryY=0.75;" target="buzzer_box" value="Alimentación 5V (+)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="350" y="473" />
+              <mxPoint x="350" y="590" />
+              <mxPoint x="780" y="590" />
+              <mxPoint x="780" y="494" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c8" edge="1" parent="1" source="p_gnd2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#2D3748;strokeWidth=2;" target="gnd_bus">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c9" edge="1" parent="1" source="led_v_box" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#2D3748;strokeWidth=2;dashed=1;" target="gnd_bus">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1110" y="173" />
+              <mxPoint x="1110" y="623" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c10" edge="1" parent="1" source="led_r_box" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#2D3748;strokeWidth=2;dashed=1;" target="gnd_bus">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1110" y="273" />
+              <mxPoint x="1110" y="623" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c11" edge="1" parent="1" source="buzzer_box" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#2D3748;strokeWidth=2;fontSize=10;" target="gnd_bus" value="Emisor (E)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
