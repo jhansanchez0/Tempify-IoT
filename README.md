@@ -50,10 +50,10 @@ La ESP32 mide las variables ambientales y dispara una alerta física inmediata e
 
 ---
 
-## 5. Diagrama de conexiones físicas
+## 4. Diagrama de conexiones físicas
 ![Diagrama de conexiones](docs/diagrama_conexiones.png)
 
-## 6. Protocolo de Comunicación
+## 5. Protocolo de Comunicación
 
 **Broker**: Eclipse Mosquitto ejecutándose en Ubuntu Server(userserver.local, puerto 1883).
 **Topic de publicación**: iot/dht11
@@ -75,7 +75,7 @@ Formato de mensaje (Payload JSON)
 
 ---
 
-## 7. Estructura de la base de datos
+## 6. Estructura de la base de datos
 El sistema utiliza SQLite3 (database/lecturas_iot.db) con la tabla lecturas estructuradas según los requisitos funcionales del proyecto. 
 
 |Campo       |Tipo |Descripción|
@@ -87,7 +87,7 @@ El sistema utiliza SQLite3 (database/lecturas_iot.db) con la tabla lecturas estr
 |valor       |  TEXT   |  Valor numérico registrado  |
 |unidad      |  TEXT  | Unidad de medida (°C o %)  |
 
-## 8. Instalación y ejecución
+## 7. Instalación y ejecución
 
 ### Requisitos previos
 
@@ -124,7 +124,7 @@ http://<IPDELSERVIDORUBUNTULOCAL>:8501 (cambiar el puerto si es necesario)
 1. Editar esp32/config.h con el SSID y contraseña de la red Wi-Fi, la dirección del broker y los pines GPIO utilizados.
 2. Subir los archivos de la carpeta esp32/(Tempify_ESP32.ino, config.h) a la placa mediante Arduino IDE o similar.
 
-## 9. Estructura del Repositorio
+## 8. Estructura del Repositorio
 
 ```
 ds8-iot/
@@ -137,7 +137,7 @@ ds8-iot/
 ├── requirements.txt     # Dependencias de Python
 └── README.md            # Documentación del proyecto
 ```
-## 10. Materiales e Inventario Utilizado
+## 9. Materiales e Inventario Utilizado
 
 | Equipo / Componente | Kit / Referencia | Cantidad |
 | :--- | :--- | :---: |
@@ -155,7 +155,7 @@ ds8-iot/
 | **Resistencia de 220 Ω** | — | 2 |
 | **Diodo 1N4007** | SunFounder | 1 |
 
-## 11. Aportes de los integrantes
+## 10. Aportes de los integrantes
 
 |Integrante  |Rol/Responsabilidades principales|
 |------------|-----------|
